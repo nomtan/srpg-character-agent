@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from typing import Sequence
 
+from .chatgpt_export import export_chatgpt_prompts
 from .planner import build_manifest
 from .prompts import build_prompt_pack
 from .quality import inspect_frames
@@ -16,7 +17,7 @@ from .rendering import assemble_sprite_sheet, get_provider, render_prompt_pack
 def create_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="srpg-character-agent",
-        description="Plan, prompt, render, inspect, and assemble SRPG animations.",
+        description="Plan, prompt, export, render, inspect, and assemble SRPG animations.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
@@ -28,6 +29,13 @@ def create_parser() -> argparse.ArgumentParser:
     prompt_parser.add_argument("bible", type=Path)
     prompt_parser.add_argument("manifest", type=Path)
     prompt_parser.add_argument("--output", "-o", type=Path, required=True)
+
+    chatgpt_parser = subparsers.add_parser(
+        "chatgpt-prompts",
+        help="Export Markdown prompts for manual image generation in ChatGPT",
+    )
+    chatgpt_parser.add_argument("prompt_pack", type=Path)
+    chatgpt_parser.add_argument("--output-dir", type=Path, required=True)
 
     render_parser = subparsers.add_parser("render")
     render_parser.add_argument("prompt_pack", type=Path)
@@ -72,6 +80,9 @@ def main(argv: Sequence[str] | None = None) -> int:
                 build_prompt_pack(_read_json(args.bible), _read_json(args.manifest)),
             )
             generated = args.output
+        elif args.command == "chatgpt-prompts":
+            export_chatgpt_prompts(_read_json(args.prompt_pack), args.output_dir)
+            generated = args.output_dir / "INDEX.md"
         elif args.command == "render":
             render_prompt_pack(
                 _read_json(args.prompt_pack), args.output_dir, get_provider(args.provider)
