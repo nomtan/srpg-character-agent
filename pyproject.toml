@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "srpg-character-agent"
-version = "0.1.0"
-description = "Animation planning agent for SRPG pixel-art characters"
+version = "0.2.0"
+description = "Animation planning and rendering agent for SRPG pixel-art characters"
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "nomtan" }]
-dependencies = []
+dependencies = ["Pillow>=10.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
