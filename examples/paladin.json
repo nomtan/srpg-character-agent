@@ -1,0 +1,9 @@
+{
+  "id": "paladin_vein",
+  "name": "Vain",
+  "weapon_type": "sword_shield",
+  "directions": ["front_left", "back_right"],
+  "frame_width": 96,
+  "frame_height": 96,
+  "actions": ["idle", "walk", "attack", "guard", "hit", "defeat"]
+}
