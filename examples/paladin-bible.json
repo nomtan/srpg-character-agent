@@ -1,0 +1,26 @@
+{
+  "character_id": "paladin_vein",
+  "name": "Vain",
+  "visual_style": "2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale",
+  "body_proportions": "large head, short torso and limbs, broad armored shoulders",
+  "silhouette": "white-armored knight with a right-side shield, sword held diagonally, flowing short cape",
+  "hair": "short layered black hair with a distinct upward forelock",
+  "face": "young adult male, determined expression, small pixel-art facial features",
+  "outfit": "dark navy under-armor visible at joints",
+  "armor": "white plate armor with restrained gold trim and no helmet",
+  "weapon": "single straight silver sword with a gold crossguard",
+  "shield": "medium white kite shield with gold rim, angled to the character's right side",
+  "cape": "short white cape attached at both shoulders with subtle gold fasteners",
+  "palette": ["white", "warm gold", "dark navy", "black", "silver", "light skin"],
+  "forbidden_changes": [
+    "helmet",
+    "different hairstyle",
+    "shield facing directly toward camera",
+    "oversized realistic anatomy",
+    "different sword design"
+  ],
+  "references": [
+    "references/paladin/front-left.png",
+    "references/paladin/back-right.png"
+  ]
+}
