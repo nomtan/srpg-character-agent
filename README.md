@@ -10,7 +10,10 @@ SRPG向けドット絵キャラクターのアニメーション設計・生成�
 - スプライトシート用マニフェストJSON生成
 - キャラクターバイブル管理
 - 全アニメーション・全フレーム用の画像生成プロンプトパック生成
-- フレーム間の同一性を保つためのseed group、固定条件、negative prompt出力
+- フレーム間の同一性を保つseed group、固定条件、negative prompt出力
+- 差し替え可能な画像生成プロバイダーインターフェース
+- オフラインのモックPNG生成
+- 透過PNGスプライトシート合成
 
 ## セットアップ
 
@@ -36,14 +39,35 @@ srpg-character-agent prompts \
   --output build/paladin-prompts.json
 ```
 
-生成される各ジョブには以下が含まれます。
+## 3. フレームを生成
 
-- action / direction / frame index
-- キャラクターの外見を固定する共通プロンプト
-- アクション固有のポーズ指示
-- アニメーション内で共有するseed group
-- negative prompt
-- 出力サイズ、背景透過、保存先ファイル名
+現在はパイプライン検証用の `mock` プロバイダーを使用できます。同じジョブIDから同じ透過PNGが生成されます。
+
+```bash
+srpg-character-agent render \
+  build/paladin-prompts.json \
+  --provider mock \
+  --output-dir build/paladin
+```
+
+生成物:
+
+```text
+build/paladin/
+├─ frames/<action>/<direction>/<frame>.png
+└─ render-report.json
+```
+
+## 4. スプライトシートを合成
+
+```bash
+srpg-character-agent sheet \
+  build/paladin-manifest.json \
+  build/paladin \
+  --output build/paladin-spritesheet.png
+```
+
+PNGと同時に、サイズと行数を記録した `paladin-spritesheet.json` も生成されます。
 
 ## 参照画像の配置規約
 
@@ -55,13 +79,14 @@ references/<character-id>/back-right.png
 references/<character-id>/details.png
 ```
 
-最低限、ゲームで使用する2方向の基準画像があると、画像生成プロバイダー接続後の同一性が大きく改善します。参照画像がなくてもプロンプトパックの生成は可能です。
+最低限、ゲームで使用する2方向の基準画像があると、実画像生成プロバイダー接続後の同一性が大きく改善します。参照画像がなくてもプロンプトパックとモック画像の生成は可能です。
 
 ## ロードマップ
 
 - Phase 1: アニメーション仕様とマニフェスト生成 ✅
 - Phase 2: 参照画像・キャラクターバイブル管理 ✅
-- Phase 3: 画像生成プロバイダー接続
+- Phase 3a: プロバイダー抽象化とモック生成 ✅
+- Phase 3b: 実画像生成プロバイダー接続
 - Phase 4: フレーム整合性・輪郭・パレット検査
-- Phase 5: PNGスプライトシート書き出し
+- Phase 5: PNGスプライトシート書き出し ✅
 - Phase 6: Godot SpriteFramesリソース生成
