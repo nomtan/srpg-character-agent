@@ -1,19 +1,14 @@
 # SRPG Character Agent
 
-SRPG向けドット絵キャラクターのアニメーション設計・生成・検証を自動化するためのエージェント基盤です。
+SRPG向けドット絵キャラクターのアニメーション設計・生成・検証を自動化するエージェント基盤です。
 
 ## 現在の機能
 
-- キャラクター定義JSONの読み込み
-- 武器種別アニメーションカタログ
-- 2方向または4方向のアニメーション展開
-- スプライトシート用マニフェストJSON生成
-- キャラクターバイブル管理
-- 全アニメーション・全フレーム用の画像生成プロンプトパック生成
-- フレーム間の同一性を保つseed group、固定条件、negative prompt出力
-- 差し替え可能な画像生成プロバイダーインターフェース
-- オフラインのモックPNG生成
+- キャラクター定義と武器種別アニメーション設計
+- キャラクターバイブルから全フレーム用プロンプトを生成
+- `mock` または OpenAI Images APIによるフレーム生成
 - 透過PNGスプライトシート合成
+- サイズ、空画像、半透明エッジ、接地位置、色数、前フレームとの差分検査
 
 ## セットアップ
 
@@ -23,55 +18,42 @@ source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -e .
 ```
 
-## 1. アニメーション設計を生成
+OpenAI画像生成も使う場合:
+
+```bash
+pip install -e ".[openai]"
+export OPENAI_API_KEY="..."  # PowerShell: $env:OPENAI_API_KEY="..."
+```
+
+## 実行フロー
 
 ```bash
 srpg-character-agent plan examples/paladin.json \
   --output build/paladin-manifest.json
-```
 
-## 2. 全フレームの生成指示を作成
-
-```bash
 srpg-character-agent prompts \
   examples/paladin-bible.json \
   build/paladin-manifest.json \
   --output build/paladin-prompts.json
-```
 
-## 3. フレームを生成
+# API費用なしの動作確認
+srpg-character-agent render build/paladin-prompts.json \
+  --provider mock --output-dir build/paladin
 
-現在はパイプライン検証用の `mock` プロバイダーを使用できます。同じジョブIDから同じ透過PNGが生成されます。
+# 実画像生成
+srpg-character-agent render build/paladin-prompts.json \
+  --provider openai --output-dir build/paladin-openai
 
-```bash
-srpg-character-agent render \
-  build/paladin-prompts.json \
-  --provider mock \
-  --output-dir build/paladin
-```
+srpg-character-agent inspect build/paladin-manifest.json build/paladin \
+  --output build/paladin-quality.json
 
-生成物:
-
-```text
-build/paladin/
-├─ frames/<action>/<direction>/<frame>.png
-└─ render-report.json
-```
-
-## 4. スプライトシートを合成
-
-```bash
-srpg-character-agent sheet \
-  build/paladin-manifest.json \
-  build/paladin \
+srpg-character-agent sheet build/paladin-manifest.json build/paladin \
   --output build/paladin-spritesheet.png
 ```
 
-PNGと同時に、サイズと行数を記録した `paladin-spritesheet.json` も生成されます。
+OpenAIプロバイダーは大きな透過PNGを生成し、指定フレームサイズへnearest-neighborで縮小します。生成結果はそのまま採用せず、`inspect` のレポートと目視確認を通してからスプライトシートへ組み込む前提です。
 
 ## 参照画像の配置規約
-
-キャラクターバイブルの `references` には、リポジトリ内の相対パスを記載します。
 
 ```text
 references/<character-id>/front-left.png
@@ -79,14 +61,12 @@ references/<character-id>/back-right.png
 references/<character-id>/details.png
 ```
 
-最低限、ゲームで使用する2方向の基準画像があると、実画像生成プロバイダー接続後の同一性が大きく改善します。参照画像がなくてもプロンプトパックとモック画像の生成は可能です。
-
 ## ロードマップ
 
 - Phase 1: アニメーション仕様とマニフェスト生成 ✅
-- Phase 2: 参照画像・キャラクターバイブル管理 ✅
-- Phase 3a: プロバイダー抽象化とモック生成 ✅
-- Phase 3b: 実画像生成プロバイダー接続
-- Phase 4: フレーム整合性・輪郭・パレット検査
+- Phase 2: キャラクターバイブルとプロンプト生成 ✅
+- Phase 3: モック・OpenAI画像生成プロバイダー ✅
+- Phase 4a: 静的フレーム品質検査 ✅
+- Phase 4b: 参照画像との類似度・アニメーション連続性検査
 - Phase 5: PNGスプライトシート書き出し ✅
 - Phase 6: Godot SpriteFramesリソース生成
