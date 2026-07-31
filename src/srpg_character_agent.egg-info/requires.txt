@@ -1,0 +1,7 @@
+Pillow>=10.0
+
+[dev]
+pytest>=8.0
+
+[openai]
+openai>=2.35.1

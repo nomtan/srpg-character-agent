@@ -1,0 +1,201 @@
+{
+  "schema_version": "0.1.0",
+  "character": {
+    "id": "paladin_vein",
+    "name": "Vain",
+    "weapon_type": "sword_shield"
+  },
+  "frame": {
+    "width": 96,
+    "height": 96
+  },
+  "sprite_sheet": {
+    "layout": "rows",
+    "columns": 8,
+    "rows": 12,
+    "width": 768,
+    "height": 1152
+  },
+  "animations": [
+    {
+      "name": "idle_front_left",
+      "action": "idle",
+      "direction": "front_left",
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "sheet": {
+        "row": 0,
+        "x": 0,
+        "y": 0,
+        "width": 576,
+        "height": 96
+      }
+    },
+    {
+      "name": "idle_back_right",
+      "action": "idle",
+      "direction": "back_right",
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "sheet": {
+        "row": 1,
+        "x": 0,
+        "y": 96,
+        "width": 576,
+        "height": 96
+      }
+    },
+    {
+      "name": "walk_front_left",
+      "action": "walk",
+      "direction": "front_left",
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "sheet": {
+        "row": 2,
+        "x": 0,
+        "y": 192,
+        "width": 768,
+        "height": 96
+      }
+    },
+    {
+      "name": "walk_back_right",
+      "action": "walk",
+      "direction": "back_right",
+      "frames": 8,
+      "fps": 10,
+      "loop": true,
+      "sheet": {
+        "row": 3,
+        "x": 0,
+        "y": 288,
+        "width": 768,
+        "height": 96
+      }
+    },
+    {
+      "name": "attack_front_left",
+      "action": "attack",
+      "direction": "front_left",
+      "frames": 8,
+      "fps": 12,
+      "loop": false,
+      "sheet": {
+        "row": 4,
+        "x": 0,
+        "y": 384,
+        "width": 768,
+        "height": 96
+      }
+    },
+    {
+      "name": "attack_back_right",
+      "action": "attack",
+      "direction": "back_right",
+      "frames": 8,
+      "fps": 12,
+      "loop": false,
+      "sheet": {
+        "row": 5,
+        "x": 0,
+        "y": 480,
+        "width": 768,
+        "height": 96
+      }
+    },
+    {
+      "name": "guard_front_left",
+      "action": "guard",
+      "direction": "front_left",
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "sheet": {
+        "row": 6,
+        "x": 0,
+        "y": 576,
+        "width": 576,
+        "height": 96
+      }
+    },
+    {
+      "name": "guard_back_right",
+      "action": "guard",
+      "direction": "back_right",
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "sheet": {
+        "row": 7,
+        "x": 0,
+        "y": 672,
+        "width": 576,
+        "height": 96
+      }
+    },
+    {
+      "name": "hit_front_left",
+      "action": "hit",
+      "direction": "front_left",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "sheet": {
+        "row": 8,
+        "x": 0,
+        "y": 768,
+        "width": 384,
+        "height": 96
+      }
+    },
+    {
+      "name": "hit_back_right",
+      "action": "hit",
+      "direction": "back_right",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "sheet": {
+        "row": 9,
+        "x": 0,
+        "y": 864,
+        "width": 384,
+        "height": 96
+      }
+    },
+    {
+      "name": "defeat_front_left",
+      "action": "defeat",
+      "direction": "front_left",
+      "frames": 8,
+      "fps": 8,
+      "loop": false,
+      "sheet": {
+        "row": 10,
+        "x": 0,
+        "y": 960,
+        "width": 768,
+        "height": 96
+      }
+    },
+    {
+      "name": "defeat_back_right",
+      "action": "defeat",
+      "direction": "back_right",
+      "frames": 8,
+      "fps": 8,
+      "loop": false,
+      "sheet": {
+        "row": 11,
+        "x": 0,
+        "y": 1056,
+        "width": 768,
+        "height": 96
+      }
+    }
+  ]
+}

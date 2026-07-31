@@ -1,0 +1,1296 @@
+{
+  "schema_version": "1.0",
+  "character_id": "paladin_vein",
+  "references": [
+    "references/paladin/front-left.png",
+    "references/paladin/back-right.png"
+  ],
+  "consistency": {
+    "shared_seed_per_animation": true,
+    "pixel_perfect": true,
+    "nearest_neighbor_only": true,
+    "lock_canvas_and_ground_contact": true
+  },
+  "jobs": [
+    {
+      "id": "paladin_vein_idle_front_left_00",
+      "action": "idle",
+      "direction": "front_left",
+      "frame_index": 0,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 1 of 6, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/front_left/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_front_left_01",
+      "action": "idle",
+      "direction": "front_left",
+      "frame_index": 1,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 2 of 6, normalized motion progress 0.200. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/front_left/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_front_left_02",
+      "action": "idle",
+      "direction": "front_left",
+      "frame_index": 2,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 3 of 6, normalized motion progress 0.400. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/front_left/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_front_left_03",
+      "action": "idle",
+      "direction": "front_left",
+      "frame_index": 3,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 4 of 6, normalized motion progress 0.600. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/front_left/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_front_left_04",
+      "action": "idle",
+      "direction": "front_left",
+      "frame_index": 4,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 5 of 6, normalized motion progress 0.800. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/front_left/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_front_left_05",
+      "action": "idle",
+      "direction": "front_left",
+      "frame_index": 5,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 6 of 6, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/front_left/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_back_right_00",
+      "action": "idle",
+      "direction": "back_right",
+      "frame_index": 0,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 1 of 6, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/back_right/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_back_right_01",
+      "action": "idle",
+      "direction": "back_right",
+      "frame_index": 1,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 2 of 6, normalized motion progress 0.200. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/back_right/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_back_right_02",
+      "action": "idle",
+      "direction": "back_right",
+      "frame_index": 2,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 3 of 6, normalized motion progress 0.400. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/back_right/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_back_right_03",
+      "action": "idle",
+      "direction": "back_right",
+      "frame_index": 3,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 4 of 6, normalized motion progress 0.600. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/back_right/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_back_right_04",
+      "action": "idle",
+      "direction": "back_right",
+      "frame_index": 4,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 5 of 6, normalized motion progress 0.800. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/back_right/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_idle_back_right_05",
+      "action": "idle",
+      "direction": "back_right",
+      "frame_index": 5,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:idle:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: idle; subtle breathing and cloth motion; feet remain planted; seamless loop. Frame 6 of 6, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/idle/back_right/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_00",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 0,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 1 of 8, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_01",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 1,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 2 of 8, normalized motion progress 0.143. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_02",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 2,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 3 of 8, normalized motion progress 0.286. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_03",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 3,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 4 of 8, normalized motion progress 0.429. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_04",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 4,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 5 of 8, normalized motion progress 0.571. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_05",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 5,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 6 of 8, normalized motion progress 0.714. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_06",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 6,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 7 of 8, normalized motion progress 0.857. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/06.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_front_left_07",
+      "action": "walk",
+      "direction": "front_left",
+      "frame_index": 7,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 8 of 8, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/front_left/07.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_00",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 0,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 1 of 8, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_01",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 1,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 2 of 8, normalized motion progress 0.143. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_02",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 2,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 3 of 8, normalized motion progress 0.286. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_03",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 3,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 4 of 8, normalized motion progress 0.429. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_04",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 4,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 5 of 8, normalized motion progress 0.571. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_05",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 5,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 6 of 8, normalized motion progress 0.714. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_06",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 6,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 7 of 8, normalized motion progress 0.857. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/06.png"
+      }
+    },
+    {
+      "id": "paladin_vein_walk_back_right_07",
+      "action": "walk",
+      "direction": "back_right",
+      "frame_index": 7,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:walk:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: walk; clear alternating steps; stable head height; readable weight transfer. Frame 8 of 8, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/walk/back_right/07.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_00",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 0,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 1 of 8, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_01",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 1,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 2 of 8, normalized motion progress 0.143. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_02",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 2,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 3 of 8, normalized motion progress 0.286. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_03",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 3,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 4 of 8, normalized motion progress 0.429. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_04",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 4,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 5 of 8, normalized motion progress 0.571. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_05",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 5,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 6 of 8, normalized motion progress 0.714. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_06",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 6,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 7 of 8, normalized motion progress 0.857. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/06.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_front_left_07",
+      "action": "attack",
+      "direction": "front_left",
+      "frame_index": 7,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 8 of 8, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/front_left/07.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_00",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 0,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 1 of 8, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_01",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 1,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 2 of 8, normalized motion progress 0.143. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_02",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 2,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 3 of 8, normalized motion progress 0.286. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_03",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 3,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 4 of 8, normalized motion progress 0.429. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_04",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 4,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 5 of 8, normalized motion progress 0.571. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_05",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 5,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 6 of 8, normalized motion progress 0.714. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_06",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 6,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 7 of 8, normalized motion progress 0.857. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/06.png"
+      }
+    },
+    {
+      "id": "paladin_vein_attack_back_right_07",
+      "action": "attack",
+      "direction": "back_right",
+      "frame_index": 7,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:attack:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: attack; anticipation, strike, impact pose, recovery; preserve weapon length. Frame 8 of 8, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/attack/back_right/07.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_front_left_00",
+      "action": "guard",
+      "direction": "front_left",
+      "frame_index": 0,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 1 of 6, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/front_left/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_front_left_01",
+      "action": "guard",
+      "direction": "front_left",
+      "frame_index": 1,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 2 of 6, normalized motion progress 0.200. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/front_left/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_front_left_02",
+      "action": "guard",
+      "direction": "front_left",
+      "frame_index": 2,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 3 of 6, normalized motion progress 0.400. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/front_left/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_front_left_03",
+      "action": "guard",
+      "direction": "front_left",
+      "frame_index": 3,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 4 of 6, normalized motion progress 0.600. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/front_left/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_front_left_04",
+      "action": "guard",
+      "direction": "front_left",
+      "frame_index": 4,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 5 of 6, normalized motion progress 0.800. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/front_left/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_front_left_05",
+      "action": "guard",
+      "direction": "front_left",
+      "frame_index": 5,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 6 of 6, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/front_left/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_back_right_00",
+      "action": "guard",
+      "direction": "back_right",
+      "frame_index": 0,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 1 of 6, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/back_right/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_back_right_01",
+      "action": "guard",
+      "direction": "back_right",
+      "frame_index": 1,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 2 of 6, normalized motion progress 0.200. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/back_right/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_back_right_02",
+      "action": "guard",
+      "direction": "back_right",
+      "frame_index": 2,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 3 of 6, normalized motion progress 0.400. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/back_right/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_back_right_03",
+      "action": "guard",
+      "direction": "back_right",
+      "frame_index": 3,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 4 of 6, normalized motion progress 0.600. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/back_right/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_back_right_04",
+      "action": "guard",
+      "direction": "back_right",
+      "frame_index": 4,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 5 of 6, normalized motion progress 0.800. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/back_right/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_guard_back_right_05",
+      "action": "guard",
+      "direction": "back_right",
+      "frame_index": 5,
+      "frame_count": 6,
+      "seed_group": "paladin_vein:guard:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: guard; shield or weapon intercepts the threat; compact defensive silhouette. Frame 6 of 6, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/guard/back_right/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_front_left_00",
+      "action": "hit",
+      "direction": "front_left",
+      "frame_index": 0,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 1 of 4, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/front_left/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_front_left_01",
+      "action": "hit",
+      "direction": "front_left",
+      "frame_index": 1,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 2 of 4, normalized motion progress 0.333. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/front_left/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_front_left_02",
+      "action": "hit",
+      "direction": "front_left",
+      "frame_index": 2,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 3 of 4, normalized motion progress 0.667. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/front_left/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_front_left_03",
+      "action": "hit",
+      "direction": "front_left",
+      "frame_index": 3,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 4 of 4, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/front_left/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_back_right_00",
+      "action": "hit",
+      "direction": "back_right",
+      "frame_index": 0,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 1 of 4, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/back_right/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_back_right_01",
+      "action": "hit",
+      "direction": "back_right",
+      "frame_index": 1,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 2 of 4, normalized motion progress 0.333. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/back_right/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_back_right_02",
+      "action": "hit",
+      "direction": "back_right",
+      "frame_index": 2,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 3 of 4, normalized motion progress 0.667. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/back_right/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_hit_back_right_03",
+      "action": "hit",
+      "direction": "back_right",
+      "frame_index": 3,
+      "frame_count": 4,
+      "seed_group": "paladin_vein:hit:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: hit; brief recoil from impact; no permanent deformation or equipment loss. Frame 4 of 4, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/hit/back_right/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_00",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 0,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 1 of 8, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_01",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 1,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 2 of 8, normalized motion progress 0.143. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_02",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 2,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 3 of 8, normalized motion progress 0.286. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_03",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 3,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 4 of 8, normalized motion progress 0.429. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_04",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 4,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 5 of 8, normalized motion progress 0.571. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_05",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 5,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 6 of 8, normalized motion progress 0.714. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_06",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 6,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 7 of 8, normalized motion progress 0.857. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/06.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_front_left_07",
+      "action": "defeat",
+      "direction": "front_left",
+      "frame_index": 7,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:front_left",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: front_left. Animation: defeat; controlled collapse ending in a readable final pose. Frame 8 of 8, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/front_left/07.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_00",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 0,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 1 of 8, normalized motion progress 0.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/00.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_01",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 1,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 2 of 8, normalized motion progress 0.143. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/01.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_02",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 2,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 3 of 8, normalized motion progress 0.286. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/02.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_03",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 3,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 4 of 8, normalized motion progress 0.429. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/03.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_04",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 4,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 5 of 8, normalized motion progress 0.571. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/04.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_05",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 5,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 6 of 8, normalized motion progress 0.714. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/05.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_06",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 6,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 7 of 8, normalized motion progress 0.857. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/06.png"
+      }
+    },
+    {
+      "id": "paladin_vein_defeat_back_right_07",
+      "action": "defeat",
+      "direction": "back_right",
+      "frame_index": 7,
+      "frame_count": 8,
+      "seed_group": "paladin_vein:defeat:back_right",
+      "prompt": "Create one production-ready SRPG pixel-art animation frame of Vain. Style: 2.5-head-tall tactical RPG pixel art, compact heroic proportions, readable at gameplay scale. Proportions: large head, short torso and limbs, broad armored shoulders. Silhouette: white-armored knight with a right-side shield, sword held diagonally, flowing short cape. Hair: short layered black hair with a distinct upward forelock. Face: young adult male, determined expression, small pixel-art facial features. Outfit: dark navy under-armor visible at joints. Armor: white plate armor with restrained gold trim and no helmet. Weapon: single straight silver sword with a gold crossguard. Shield: medium white kite shield with gold rim, angled to the character's right side. Cape: short white cape attached at both shoulders with subtle gold fasteners. Palette: white, warm gold, dark navy, black, silver, light skin. Canvas 96x96 pixels, transparent background, crisp hand-authored pixel clusters, no antialiasing, fixed character scale, fixed ground line, centered anchor point, game-ready sprite. Direction: back_right. Animation: defeat; controlled collapse ending in a readable final pose. Frame 8 of 8, normalized motion progress 1.000. Match adjacent frames exactly in identity, equipment, palette, pixel density, camera angle, lighting, outline thickness, and foot anchor.",
+      "negative_prompt": "no background, no floor tile, no text, no UI, no shadow outside sprite, no blur, no antialiasing, no gradients, no semi-transparent edge pixels, no camera change, no zoom, no anatomy drift, no extra limbs, no missing gear, no weapon swapping, no palette drift, no inconsistent proportions, helmet, different hairstyle, shield facing directly toward camera, oversized realistic anatomy, different sword design",
+      "output": {
+        "width": 96,
+        "height": 96,
+        "transparent_background": true,
+        "filename": "frames/defeat/back_right/07.png"
+      }
+    }
+  ]
+}

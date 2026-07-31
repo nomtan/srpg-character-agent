@@ -1,0 +1,2 @@
+[console_scripts]
+srpg-character-agent = srpg_character_agent.cli:main
