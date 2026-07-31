@@ -9,12 +9,13 @@ from typing import Sequence
 
 from .planner import build_manifest
 from .prompts import build_prompt_pack
+from .rendering import assemble_sprite_sheet, get_provider, render_prompt_pack
 
 
 def create_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="srpg-character-agent",
-        description="Plan and prepare SRPG pixel-art character animations.",
+        description="Plan, prompt, render, and assemble SRPG pixel-art animations.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 
@@ -33,6 +34,26 @@ def create_parser() -> argparse.ArgumentParser:
     prompt_parser.add_argument("manifest", type=Path, help="Animation manifest JSON file")
     prompt_parser.add_argument(
         "--output", "-o", type=Path, required=True, help="Output prompt-pack JSON"
+    )
+
+    render_parser = subparsers.add_parser(
+        "render", help="Render every frame in a prompt pack"
+    )
+    render_parser.add_argument("prompt_pack", type=Path, help="Prompt-pack JSON file")
+    render_parser.add_argument(
+        "--provider", default="mock", help="Frame provider name (default: mock)"
+    )
+    render_parser.add_argument(
+        "--output-dir", type=Path, required=True, help="Directory for rendered frames"
+    )
+
+    sheet_parser = subparsers.add_parser(
+        "sheet", help="Assemble rendered frames into a sprite sheet"
+    )
+    sheet_parser.add_argument("manifest", type=Path, help="Animation manifest JSON file")
+    sheet_parser.add_argument("frames_root", type=Path, help="Rendered output directory")
+    sheet_parser.add_argument(
+        "--output", "-o", type=Path, required=True, help="Output PNG sprite sheet"
     )
     return parser
 
@@ -58,17 +79,37 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         if args.command == "plan":
             result = build_manifest(_read_json(args.input))
+            _write_json(args.output, result)
+            generated = args.output
         elif args.command == "prompts":
             result = build_prompt_pack(
                 _read_json(args.bible), _read_json(args.manifest)
             )
+            _write_json(args.output, result)
+            generated = args.output
+        elif args.command == "render":
+            result = render_prompt_pack(
+                _read_json(args.prompt_pack), args.output_dir, get_provider(args.provider)
+            )
+            generated = args.output_dir / "render-report.json"
+        elif args.command == "sheet":
+            result = assemble_sprite_sheet(
+                _read_json(args.manifest), args.frames_root, args.output
+            )
+            _write_json(args.output.with_suffix(".json"), result)
+            generated = args.output
         else:  # pragma: no cover
             raise ValueError(f"unsupported command: {args.command}")
-        _write_json(args.output, result)
-    except (OSError, json.JSONDecodeError, KeyError, TypeError, ValueError) as exc:
+    except (
+        OSError,
+        json.JSONDecodeError,
+        KeyError,
+        TypeError,
+        ValueError,
+    ) as exc:
         raise SystemExit(f"error: {exc}") from exc
 
-    print(f"Generated: {args.output}")
+    print(f"Generated: {generated}")
     return 0
 
 
